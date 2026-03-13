@@ -13,5 +13,6 @@ venv/
 .venv/
 env/
 
-# Generated output
+# Generated output (allow samples/ directory)
 *.pptx
+!samples/*.pptx
