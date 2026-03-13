@@ -15,4 +15,6 @@ env/
 
 # Generated output (allow samples/ directory)
 *.pptx
+*.pdf
 !samples/*.pptx
+!samples/*.pdf
